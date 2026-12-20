@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWOS — noslēguma darba prezentācija</title>
+  <style>
+    :root{--ink:#172a26;--muted:#60716b;--paper:#f4f6f1;--green:#28634d;--line:#d8e1d8;--coral:#ca6849;--blue:#477990;--gold:#bd9131}
+    *{box-sizing:border-box}body{margin:0;background:#dfe5df;color:var(--ink);font-family:"Trebuchet MS",Arial,sans-serif;letter-spacing:0}
+    .deck{min-height:100vh;display:grid;place-items:center;padding:24px}.slide{display:none;position:relative;width:min(1120px,100%);min-height:min(630px,calc(100vh - 100px));padding:clamp(28px,6vw,72px);overflow:hidden;background:var(--paper);border:1px solid #cbd6cc}
+    .slide.active{display:flex;flex-direction:column;justify-content:center}.slide::after{content:"";position:absolute;right:-110px;top:-150px;width:340px;height:340px;border:1px solid #ccd9cd;border-radius:50%;box-shadow:0 0 0 38px rgba(45,101,79,.025),0 0 0 76px rgba(45,101,79,.02);pointer-events:none}
+    .brand{position:absolute;top:24px;left:clamp(28px,6vw,72px);display:flex;align-items:center;gap:10px;font-weight:800}.mark{display:grid;place-items:center;width:30px;height:30px;background:var(--green);color:white;border-radius:5px}
+    .number{position:absolute;right:28px;bottom:24px;color:var(--muted);font-size:14px}.eyebrow{margin:0 0 18px;color:var(--green);font-size:13px;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+    h1,h2{font-family:"Trebuchet MS",Arial,sans-serif;letter-spacing:0}h1{max-width:780px;margin:0;font-size:clamp(40px,7vw,76px);line-height:1.04}h2{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 24px}p{max-width:760px;color:var(--muted);font-size:clamp(17px,2vw,21px);line-height:1.55}.accent{color:var(--coral)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.item{padding:18px;border:1px solid var(--line);background:#fff;min-height:120px}.item b{display:block;margin-bottom:8px}.item span{color:var(--muted);font-size:15px;line-height:1.45}
+    .flow{display:flex;align-items:stretch;gap:12px;margin:22px 0}.node{flex:1;padding:20px;background:#fff;border:1px solid var(--line)}.node strong{display:block;margin-bottom:9px}.node small{color:var(--muted);line-height:1.4}.arrow{align-self:center;color:var(--green);font-size:24px}
+    .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}.metric{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line);font-size:16px}.metric b{color:var(--green)}
+    .tool{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:220px 1fr;gap:20px}.tool code{color:var(--green);font-size:16px;font-weight:bold}.tool span{color:var(--muted);line-height:1.45}
+    .bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:16px;padding:12px;background:rgba(244,246,241,.96);border-top:1px solid var(--line)}button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;cursor:pointer;font:inherit}button:hover{border-color:var(--green)}.progress{width:140px;height:4px;background:var(--line)}.progress i{display:block;height:100%;width:14.28%;background:var(--green);transition:width .2s}
+    @media(max-width:700px){.deck{padding:10px}.slide{min-height:calc(100vh - 88px);padding:70px 24px 55px}.brand{left:24px;top:18px}.grid{grid-template-columns:1fr}.flow{flex-direction:column}.arrow{transform:rotate(90deg)}.metrics{grid-template-columns:1fr}.tool{grid-template-columns:1fr;gap:6px}.number{right:18px;bottom:14px}}
+    @media print{body{background:white}.deck{display:block;padding:0}.slide,.slide.active{display:flex!important;width:100%;height:100vh;min-height:100vh;break-after:page;border:0}.bar{display:none}}
+  </style>
+</head>
+<body>
+  <main class="deck" aria-live="polite">
+    <section class="slide active">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">Noslēguma darbs · Mākslīgā intelekta pamati</p>
+      <h1>Akumulatoru dati.<br><span class="accent">Vienuviet.</span></h1>
+      <p>UPS rādījumu savākšana, pārskatīšana un droša nolasīšana gan tīmekļa lapā, gan ar MCP rīkiem.</p>
+      <div class="number">01 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">01 · Problēma</p><h2>UPS stāvokli vajag pārbaudīt pēc datiem, nevis minējumiem.</h2>
+      <div class="grid">
+        <div class="item"><b>Attālināti mērījumi</b><span>APC UPS sniedz spriegumu, slodzi, uzlādi, statusu un citus laukus.</span></div>
+        <div class="item"><b>Vēsture</b><span>Atsevišķs mērījums ir noderīgs, bet tendence palīdz pamanīt izmaiņas.</span></div>
+        <div class="item"><b>Divi lietotāji</b><span>Cilvēks redz paneli; Claude nolasa tos pašus ierakstus caur MCP.</span></div>
+      </div><div class="number">02 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">02 · Uzbūve</p><h2>No UPS līdz kopīgai datubāzei.</h2>
+      <div class="flow">
+        <div class="node"><strong>UPS + apcaccess</strong><small>Linux klients nolasa visus APC laukus.</small></div><span class="arrow">→</span>
+        <div class="node"><strong>HTTPS + Bearer</strong><small>JSON POST ar piekļuves tokenu.</small></div><span class="arrow">→</span>
+        <div class="node"><strong>PHP + MySQL</strong><small>Tokens pārbaudīts; dati saglabāti transakcijā.</small></div>
+      </div>
+      <div class="flow">
+        <div class="node"><strong>Cilvēka panelis</strong><small>Pieteikšanās, meklēšana, detaļas, ievades forma, grafiki.</small></div><span class="arrow">↔</span>
+        <div class="node"><strong>MCP</strong><small>Trīs tikai-lasāmi rīki piekļūst tai pašai datubāzei.</small></div>
+      </div><div class="number">03 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">03 · Dati</p><h2>Snapshot un mainīgie APC lauki.</h2>
+      <div class="flow">
+        <div class="node"><strong>users</strong><small>Konts un paroles hash.</small></div><span class="arrow">→</span>
+        <div class="node"><strong>apc_readings</strong><small>Ierīce, īpašnieks, avota un saņemšanas laiks.</small></div><span class="arrow">→</span>
+        <div class="node"><strong>apc_reading_fields</strong><small>Lauka nosaukums, raw, skaitlis vai teksts, mērvienība.</small></div>
+      </div>
+      <div class="metrics"><div class="metric"><span>LINEV</span><b>233.0 Volts</b></div><div class="metric"><span>BCHARGE</span><b>100.0 Percent</b></div><div class="metric"><span>STATUS</span><b>ONLINE</b></div><div class="metric"><span>BATTV</span><b>13.6 Volts</b></div></div>
+      <p class="small">Skaitliskie lauki izmanto DECIMAL(14,4); visi lauki saglabā arī sākotnējo vērtību.</p><div class="number">04 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">04 · MCP rīki</p><h2>Claude lasa, bet nemaina datus.</h2>
+      <div class="tool"><code>list_readings</code><span>Meklē lietotāja mērījumus pēc ierīces, APC lauka vai vērtības.</span></div>
+      <div class="tool"><code>get_reading</code><span>Atgriež viena mērījuma visus APC laukus.</span></div>
+      <div class="tool"><code>get_metric_history</code><span>Atgriež skaitliskas metrikas vēsturi izvēlētā periodā līdz 168 stundām.</span></div>
+      <p>Katrs vaicājums ierobežots ar tokena īpašnieka `user_id`. Ja dati nav atrasti, rīks to pasaka.</p><div class="number">05 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">05 · Drošība</p><h2>Piekļuves robežas ir datu plūsmas daļa.</h2>
+      <div class="grid">
+        <div class="item"><b>Paroles</b><span>Hash ar PHP password_hash; autentifikācija ar password_verify.</span></div>
+        <div class="item"><b>API tokeni</b><span>Datubāzē glabā tikai SHA-256 jaucējvērtību; klienta fails nav Git.</span></div>
+        <div class="item"><b>Sesija un forma</b><span>HTTPS, HttpOnly/SameSite sīkdatne, CSRF aizsardzība un servera validācija.</span></div>
+        <div class="item"><b>Rīki</b><span>MCP ir tikai-lasāms; SQL vaicājumi parametrizēti un filtrēti pēc lietotāja.</span></div>
+        <div class="item"><b>Publiski dati</b><span>Pirms publiskas demonstrācijas jāizvērtē reāla UPS sērijas numura slēpšana.</span></div>
+        <div class="item"><b>Validācija</b><span>Nederīgs JSON, tokena, lauka vai skaitliskās ievades gadījumā serveris noraida pieprasījumu.</span></div>
+      </div><div class="number">06 / 07</div>
+    </section>
+    <section class="slide">
+      <div class="brand"><span class="mark">A</span> AWOS</div>
+      <p class="eyebrow">06 · Secinājumi</p><h2>Viena patiesība. Divi piekļuves veidi.</h2>
+      <p>Klienta testa sūtījums saglabāja 37 APC laukus; datubāzē bija četri snapshoti. Cilvēka lapa un MCP vaicā tās pašas saistītās tabulas.</p>
+      <div class="grid"><div class="item"><b>Pabeigts</b><span>Datu shēma, HTTPS saņemšana, tokenu pārbaude un uzkrāšana.</span></div><div class="item"><b>Jāparāda aizstāvēšanā</b><span>Login, meklēšana, detaļas, nederīga ievade un trīs Claude rīki.</span></div><div class="item"><b>Nākamais</b><span>Izvietošanas pārbaude, 15+ ieraksti, Claude ekrānuzņēmumi, GitHub vēsture.</span></div></div>
+      <p class="eyebrow mt-4">Paldies!</p><div class="number">07 / 07</div>
+    </section>
+  </main>
+  <nav class="bar" aria-label="Slaidu vadība"><button type="button" id="prev" aria-label="Iepriekšējais slaids">←</button><span id="counter">1 / 7</span><div class="progress"><i id="progress"></i></div><button type="button" id="next" aria-label="Nākamais slaids">→</button></nav>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let current = 0;
+    function show(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+      document.querySelector('#counter').textContent = `${current + 1} / ${slides.length}`;
+      document.querySelector('#progress').style.width = `${((current + 1) / slides.length) * 100}%`;
+    }
+    document.querySelector('#prev').addEventListener('click', () => show(current - 1));
+    document.querySelector('#next').addEventListener('click', () => show(current + 1));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'ArrowRight' || event.key === ' ') show(current + 1);
+      if (event.key === 'ArrowLeft') show(current - 1);
+    });
+  </script>
+</body>
+</html>

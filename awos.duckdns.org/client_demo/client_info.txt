@@ -1,0 +1,40 @@
+demo@giza:~$ mkdir awos_client
+demo@giza:~$ apcaccess
+APC      : 001,036,0852
+DATE     : 2026-12-20 19:24:15 +0200
+HOSTNAME : giza
+VERSION  : 3.14.14 (31 May 2016) debian
+UPSNAME  : giza
+CABLE    : USB Cable
+DRIVER   : USB UPS Driver
+UPSMODE  : Stand Alone
+STARTTIME: 2026-12-18 19:45:07 +0200
+MODEL    : Back-UPS ES 850G2
+STATUS   : ONLINE
+LINEV    : 231.0 Volts
+LOADPCT  : 10.0 Percent
+BCHARGE  : 100.0 Percent
+TIMELEFT : 34.3 Minutes
+MBATTCHG : 5 Percent
+MINTIMEL : 3 Minutes
+MAXTIME  : 0 Seconds
+SENSE    : Medium
+LOTRANS  : 180.0 Volts
+HITRANS  : 266.0 Volts
+ALARMDEL : 30 Seconds
+BATTV    : 13.6 Volts
+LASTXFER : Low line voltage
+NUMXFERS : 0
+TONBATT  : 0 Seconds
+CUMONBATT: 0 Seconds
+XOFFBATT : N/A
+SELFTEST : NO
+STATFLAG : 0x05000008
+SERIALNO : 5B2008T40875
+BATTDATE : 2020-02-19
+NOMINV   : 230 Volts
+NOMBATTV : 12.0 Volts
+NOMPOWER : 520 Watts
+FIRMWARE : 938.a2 .I USB FW:a2
+END APC  : 2026-12-20 19:24:17 +0200
+demo@giza:~$
